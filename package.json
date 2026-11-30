@@ -231,7 +231,7 @@
 		"@tanstack/ai-ollama": "1.1.0",
 		"@tanstack/ai-openai": "1.1.1",
 		"@types/mocha": "10.0.10",
-		"@types/node": "26.6.6",
+		"@types/node": "26.6.11",
 		"@types/sinon": "22.0.2",
 		"@types/vscode": "1.145.0",
 		"@vscode/test-cli": "0.0.15",
