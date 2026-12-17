@@ -11,6 +11,6 @@ minimumReleaseAgeExclude:
 overrides:
   cross-spawn: 7.1.2
   glob: 14.0.6
-  minimatch: 11.0.8
+  minimatch: 11.0.11
   serialize-javascript: 7.1.4
   diff: 9.0.0
