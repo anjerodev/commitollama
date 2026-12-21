@@ -229,7 +229,7 @@
 		"@biomejs/biome": "2.6.9",
 		"@tanstack/ai": "1.8.0",
 		"@tanstack/ai-ollama": "1.1.0",
-		"@tanstack/ai-openai": "1.1.1",
+		"@tanstack/ai-openai": "1.2.0",
 		"@types/mocha": "10.0.10",
 		"@types/node": "26.6.11",
 		"@types/sinon": "22.0.2",
