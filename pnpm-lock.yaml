@@ -25,8 +25,8 @@ importers:
         specifier: 1.1.0
         version: 1.1.0(@tanstack/ai@1.8.0(zod@4.6.7))
       '@tanstack/ai-openai':
-        specifier: 1.1.1
-        version: 1.1.1(@tanstack/ai@1.8.0(zod@4.6.7))(zod@4.6.7)
+        specifier: 1.2.0
+        version: 1.2.0(@tanstack/ai@1.8.0(zod@4.6.7))(zod@4.6.7)
       '@types/mocha':
         specifier: 10.0.10
         version: 10.0.10
@@ -502,13 +502,16 @@ packages:
     peerDependencies:
       '@tanstack/ai': ^1.1.0
 
-  '@tanstack/ai-openai@1.1.1':
-    resolution: {integrity: sha512-IzieUf8FmAaZOVV4ADM3PrL0W7GQ+SPB1BOLHU/EG+cVGcg+KuunlflNrjJJB7pcvJTZUoOhgBn2ljn8NH4mdw==}
+  '@tanstack/ai-openai@1.2.0':
+    resolution: {integrity: sha512-OLZ/w0m5J3Iu+8i0f78Jp+LOc2I3K8+yWTmDK+Rb5ft/LM+AqdM8krPKthvB//qPOSlmyK+qmrVeGShUYlcXVw==}
     peerDependencies:
-      '@tanstack/ai': ^1.2.0
+      '@tanstack/ai': ^1.7.0
 
   '@tanstack/ai-utils@1.1.0':
     resolution: {integrity: sha512-li47v/794azVLourgteS/+jjH/ZF+cIp/3RMVA1VybtKAFiMy3ZGxREU10OzfUghMzYLdfpK2l6ahvlWxNVHug==}
+
+  '@tanstack/ai-utils@1.2.0':
+    resolution: {integrity: sha512-qIq7PMGwo9G6KBxh0XwJeT/LI88exq0ixbq+seMrEW6Mpz3rAOaxcqf6lT5gBndaWG9Ede8QdCzVcmL2dldQDg==}
 
   '@tanstack/ai@1.8.0':
     resolution: {integrity: sha512-y6Ya7qweT4U8gsi/t16cQkHXB2SLxmVJBvvjEPdkSvgDqGeea6LWRk3vpjzs12IsNAHK231DY9t4hTC0x3ZiAw==}
@@ -524,10 +527,10 @@ packages:
     engines: {node: '>=18'}
     hasBin: true
 
-  '@tanstack/openai-base@1.0.2':
-    resolution: {integrity: sha512-rykBjNg8C4rSfI+JDHwKnqt+SzupuxZlXPHBJD8pY2fO+0Cbbb8BsMVNECoW5EIPxEbfoNaSwTFcUvWjDsN+vA==}
+  '@tanstack/openai-base@1.4.0':
+    resolution: {integrity: sha512-H7UuXumjAFC4jWEKgzhR5Syk8Ml1CeKKJO2cNQJOeQ3KjZeuECgwz32ZguIUSxCTVYrJ9uOPnU5GPTwyM+21Jw==}
     peerDependencies:
-      '@tanstack/ai': ^1.2.0
+      '@tanstack/ai': ^1.15.0
 
   '@types/istanbul-lib-coverage@2.0.6':
     resolution: {integrity: sha512-2QF/t/auWm0lsy8XtKVPG19v3sSOQlJe/YHZgfjb/KBBHOGSV+J2q/S671rcq9uTBrLAXmZpqJiaQbMT+zNU1w==}
@@ -1886,11 +1889,11 @@ snapshots:
       '@tanstack/ai-utils': 1.1.0
       ollama: 0.6.4
 
-  '@tanstack/ai-openai@1.1.1(@tanstack/ai@1.8.0(zod@4.6.7))(zod@4.6.7)':
+  '@tanstack/ai-openai@1.2.0(@tanstack/ai@1.8.0(zod@4.6.7))(zod@4.6.7)':
     dependencies:
       '@tanstack/ai': 1.8.0(zod@4.6.7)
       '@tanstack/ai-utils': 1.1.0
-      '@tanstack/openai-base': 1.0.2(@tanstack/ai@1.8.0(zod@4.6.7))(zod@4.6.7)
+      '@tanstack/openai-base': 1.4.0(@tanstack/ai@1.8.0(zod@4.6.7))(zod@4.6.7)
       openai: 7.53.0(zod@4.6.7)
     transitivePeerDependencies:
       - '@aws-sdk/credential-provider-node'
@@ -1902,6 +1905,8 @@ snapshots:
       - zod
 
   '@tanstack/ai-utils@1.1.0': {}
+
+  '@tanstack/ai-utils@1.2.0': {}
 
   '@tanstack/ai@1.8.0(zod@4.6.7)':
     dependencies:
@@ -1917,10 +1922,10 @@ snapshots:
 
   '@tanstack/devtools-event-client@0.4.4': {}
 
-  '@tanstack/openai-base@1.0.2(@tanstack/ai@1.8.0(zod@4.6.7))(zod@4.6.7)':
+  '@tanstack/openai-base@1.4.0(@tanstack/ai@1.8.0(zod@4.6.7))(zod@4.6.7)':
     dependencies:
       '@tanstack/ai': 1.8.0(zod@4.6.7)
-      '@tanstack/ai-utils': 1.1.0
+      '@tanstack/ai-utils': 1.2.0
       openai: 7.53.0(zod@4.6.7)
     transitivePeerDependencies:
       - '@aws-sdk/credential-provider-node'
